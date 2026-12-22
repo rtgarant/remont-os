@@ -297,7 +297,8 @@ export const useAppStore = create<AppState>()(
     }),
     {
       name: 'remont-os-demo-v1',
-      version: 1,
+      // v2: пути к фото из public/ теперь учитывают base сборки (/remont-os/ на GitHub Pages).
+      version: 2,
       storage: createJSONStorage(() => safeStorage),
       partialize: (state) => ({
         role: state.role,
