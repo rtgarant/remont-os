@@ -11,6 +11,12 @@ import type {
   WorkerNotice,
 } from '../types';
 
+/**
+ * Путь к статике из public/ с учётом base сборки:
+ * локально это /images/..., на GitHub Pages — /remont-os/images/...
+ */
+const asset = (file: string): string => `${import.meta.env.BASE_URL}images/${file}`;
+
 export const CLIENT = {
   name: 'Андрей Смирнов',
   shortName: 'Андрей',
@@ -422,7 +428,7 @@ const TASKS: Task[] = [
 const PHOTOS: Photo[] = [
   {
     id: 'photo-01',
-    url: '/images/gallery-01.jpg',
+    url: asset('gallery-01.jpg'),
     stageId: 'stage-5',
     workTitle: 'Штукатурка стен',
     takenAt: '2026-12-22T14:32:00+03:00',
@@ -433,7 +439,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-02',
-    url: '/images/gallery-02.jpg',
+    url: asset('gallery-02.jpg'),
     stageId: 'stage-5',
     workTitle: 'Затирка поверхности',
     takenAt: '2026-12-22T14:26:00+03:00',
@@ -444,7 +450,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-03',
-    url: '/images/gallery-03.jpg',
+    url: asset('gallery-03.jpg'),
     stageId: 'stage-5',
     workTitle: 'Проверка плоскости',
     takenAt: '2026-12-22T14:18:00+03:00',
@@ -455,7 +461,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-04',
-    url: '/images/gallery-04.jpg',
+    url: asset('gallery-04.jpg'),
     stageId: 'stage-5',
     workTitle: 'Подготовка поверхностей',
     takenAt: '2026-12-21T16:40:00+03:00',
@@ -466,7 +472,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-05',
-    url: '/images/gallery-05.jpg',
+    url: asset('gallery-05.jpg'),
     stageId: 'stage-5',
     workTitle: 'Подготовка поверхностей',
     takenAt: '2026-12-21T16:12:00+03:00',
@@ -477,7 +483,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-06',
-    url: '/images/gallery-06.jpg',
+    url: asset('gallery-06.jpg'),
     stageId: 'stage-5',
     workTitle: 'Подготовка поверхностей',
     takenAt: '2026-12-21T15:48:00+03:00',
@@ -488,7 +494,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-07',
-    url: '/images/gallery-07.jpg',
+    url: asset('gallery-07.jpg'),
     stageId: 'stage-5',
     workTitle: 'Штукатурка стен',
     takenAt: '2026-12-20T17:10:00+03:00',
@@ -499,7 +505,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-08',
-    url: '/images/gallery-08.jpg',
+    url: asset('gallery-08.jpg'),
     stageId: 'stage-5',
     workTitle: 'Штукатурка стен',
     takenAt: '2026-12-20T16:35:00+03:00',
@@ -510,7 +516,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-09',
-    url: '/images/gallery-09.jpg',
+    url: asset('gallery-09.jpg'),
     stageId: 'stage-5',
     workTitle: 'Подготовка поверхностей',
     takenAt: '2026-12-19T17:05:00+03:00',
@@ -521,7 +527,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-10',
-    url: '/images/gallery-10.jpg',
+    url: asset('gallery-10.jpg'),
     stageId: 'stage-5',
     workTitle: 'Подготовка поверхностей',
     takenAt: '2026-12-19T16:40:00+03:00',
@@ -532,7 +538,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-11',
-    url: '/images/gallery-11.jpg',
+    url: asset('gallery-11.jpg'),
     stageId: 'stage-2',
     workTitle: 'Демонтаж',
     takenAt: '2026-12-18T17:20:00+03:00',
@@ -543,7 +549,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-12',
-    url: '/images/gallery-12.jpg',
+    url: asset('gallery-12.jpg'),
     stageId: 'stage-2',
     workTitle: 'Демонтаж',
     takenAt: '2026-12-18T16:05:00+03:00',
@@ -554,7 +560,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-13',
-    url: '/images/gallery-13.jpg',
+    url: asset('gallery-13.jpg'),
     stageId: 'stage-3',
     workTitle: 'Черновая электрика',
     takenAt: '2026-12-17T17:50:00+03:00',
@@ -565,7 +571,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-14',
-    url: '/images/gallery-14.jpg',
+    url: asset('gallery-14.jpg'),
     stageId: 'stage-3',
     workTitle: 'Черновая электрика',
     takenAt: '2026-12-17T17:15:00+03:00',
@@ -576,7 +582,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-15',
-    url: '/images/gallery-15.jpg',
+    url: asset('gallery-15.jpg'),
     stageId: 'stage-4',
     workTitle: 'Черновая сантехника',
     takenAt: '2026-12-16T18:00:00+03:00',
@@ -587,7 +593,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-16',
-    url: '/images/gallery-16.jpg',
+    url: asset('gallery-16.jpg'),
     stageId: 'stage-4',
     workTitle: 'Черновая сантехника',
     takenAt: '2026-12-16T17:25:00+03:00',
@@ -598,7 +604,7 @@ const PHOTOS: Photo[] = [
   },
   {
     id: 'photo-17',
-    url: '/images/gallery-17.jpg',
+    url: asset('gallery-17.jpg'),
     stageId: 'stage-1',
     workTitle: 'Подготовка объекта',
     takenAt: '2026-12-11T12:10:00+03:00',
@@ -623,7 +629,7 @@ const APPROVALS: Approval[] = [
     status: 'pending',
     createdAt: '2026-12-22T10:20:00+03:00',
     initiator: 'Михаил Петров',
-    attachments: ['/images/approval-floor-1.jpg', '/images/approval-floor-2.jpg'],
+    attachments: [asset('approval-floor-1.jpg'), asset('approval-floor-2.jpg')],
   },
   {
     id: 'approval-tile',
@@ -639,7 +645,7 @@ const APPROVALS: Approval[] = [
     decidedAt: '2026-12-21T18:20:00+03:00',
     clientComment: 'Отличный вариант, согласовано. Именно тёплый серый.',
     initiator: 'Михаил Петров',
-    attachments: ['/images/approval-tile-1.jpg', '/images/approval-tile-2.jpg'],
+    attachments: [asset('approval-tile-1.jpg'), asset('approval-tile-2.jpg')],
   },
   {
     id: 'approval-sockets',
@@ -656,7 +662,7 @@ const APPROVALS: Approval[] = [
     decidedAt: '2026-12-16T12:10:00+03:00',
     clientComment: 'Согласовано, добавляем. Спасибо, что предусмотрели заранее.',
     initiator: 'Михаил Петров',
-    attachments: ['/images/approval-sockets.jpg'],
+    attachments: [asset('approval-sockets.jpg')],
   },
   {
     id: 'approval-niche',
@@ -671,7 +677,7 @@ const APPROVALS: Approval[] = [
     decidedAt: '2026-12-17T10:05:00+03:00',
     clientComment: 'Пока оставляем как в проекте, к нише вернёмся позже.',
     initiator: 'Михаил Петров',
-    attachments: ['/images/approval-niche.jpg'],
+    attachments: [asset('approval-niche.jpg')],
   },
 ];
 
